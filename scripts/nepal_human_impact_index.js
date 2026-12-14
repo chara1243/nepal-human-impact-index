@@ -17,7 +17,7 @@ if (Math.abs(WEIGHTS.lights + WEIGHTS.urbanProx + WEIGHTS.cropland - 1) > 1e-9) 
 }
 
 // ---------- Study area ----------
-
+var Nepal
 var geom  = nepal.geometry();
 Map.centerObject(nepal, 7);
 
