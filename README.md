@@ -22,7 +22,7 @@ HII = 0.40 * lights + 0.40 * urban_proximity + 0.20 * cropland
 - Interactive map layer with legend
 - National mean, median and 90th percentile of HII
 - Area (km²) in four impact classes (low, moderate, high, very high)
-- Optional, GeoTIFF export to Google Drive (100 m)
+- Optional GeoTIFF export to Google Drive (100 m)
 
 ## How to run
 1. Open the [GEE Code Editor](https://code.earthengine.google.com/) (free account required).
