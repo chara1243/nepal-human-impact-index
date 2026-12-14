@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this script, please cite it as below."
+title: "Nepal Human Impact Index (Google Earth Engine script)"
+type: software
+authors:
+  - family-names: "Bhattarai"
+    given-names: "Charan"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/nepal-human-impact-index"
+keywords:
+  - Google Earth Engine
+  - Human Impact Index
+  - Nepal
+  - remote sensing
+  - night-time lights
